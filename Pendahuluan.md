@@ -1,0 +1,1 @@
+Selamat datang di sistem informasi pendataan pelatihan, sistem ini di kembangkan untuk memberikan sebuah perubahan dan kemudahaan bagi penyelenggara pelatihan aparatur negara yang lebih baik profesional dan efisens
